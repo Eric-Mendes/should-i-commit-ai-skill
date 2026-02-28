@@ -4,7 +4,7 @@ This skill helps you decide if you should commit your changes in a dbt project. 
 
 ## Installation
 
-1.  Make sure you have Python 3 installed.
+1.  Make sure y ou have Python 3 installed.
 2.  Make sure you have dbt installed and have a `manifest.json` file in your `target` directory.
 3.  Place the `skills` directory and the `skills.sh` file in your dbt project's root directory.
 4.  Make the `should-i-commit` script executable:
